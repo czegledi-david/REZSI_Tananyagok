@@ -1,0 +1,4 @@
+mkdocs-material>=9.5,<10
+mkdocs-awesome-pages-plugin>=2.9
+mkdocs-glightbox>=0.4
+mkdocs-pdf>=0.1

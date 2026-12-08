@@ -1,4 +1,5 @@
 site_name: Tananyagok
+site_url: https://tananyagok.czegledidavid.com/
 theme:
   name: material
   language: hu
@@ -27,7 +28,6 @@ plugins:
   - search
   - glightbox
   - mkdocs-pdf
-  - search
   - blog:
      archive: false
 markdown_extensions:

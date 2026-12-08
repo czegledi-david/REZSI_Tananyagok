@@ -1,0 +1,20 @@
+# Rackhost (Apache) beállítások a tananyagok.czegledidavid.com aldomainhez.
+# A GitHub Actions a buildelt oldal mellé másolja fel.
+
+# Saját, MkDocs által generált 404-es oldal
+ErrorDocument 404 /404.html
+
+# Mappák tartalmát ne listázza ki a szerver
+Options -Indexes
+
+# Gyorsítótárazás: a CSS/JS/képek sokáig, a HTML oldalak nem
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

@@ -1,0 +1,45 @@
+name: Tananyagok build & deploy (Rackhost)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # kézi indítás az Actions fülről
+
+# Egyszerre csak egy feltöltés fusson
+concurrency:
+  group: deploy-rackhost
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      NO_MKDOCS_2_WARNING: "1"
+    steps:
+      - name: Repó letöltése
+        uses: actions/checkout@v4
+
+      - name: Python beállítása
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Függőségek telepítése
+        run: pip install -r requirements.txt
+
+      - name: MkDocs build
+        run: |
+          mkdocs build --clean
+          cp deploy/.htaccess site/.htaccess
+
+      - name: Feltöltés a Rackhostra (FTPS)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./site/
+          # Az FTP-fiók gyökere már az aldomain mappája
+          server-dir: ./

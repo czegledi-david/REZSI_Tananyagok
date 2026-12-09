@@ -1,15 +1,33 @@
 # Mérföldkövek és Haladás
 
-Ezen az oldalon követheted, hogy az egyes tantárgyak és témakörök digitális tananyagai milyen készültségi szinten állnak. A már elérhető tananyagok nevére kattintva rögtön az első leckéhez jutsz.
+Ezen az oldalon követheted, hogy az egyes évfolyamok és témakörök digitális tananyagai milyen készültségi szinten állnak. A már elérhető tananyagok nevére kattintva rögtön az első órához vagy leckéhez jutsz.
 
 !!! abstract "Összesítés"
-    **12 modulból 5 elkészült, 2 folyamatban, 5 tervezett.**
+    **🎒 Évfolyamok:** 10 tantárgyból (5 évfolyam × elmélet és gyakorlat) **1 elkészült**.
+
+    <progress value="10" max="100" style="width: 100%; height: 10px;"></progress>
+
+    **📚 Témakörök:** 12 modulból **5 elkészült**, 2 folyamatban, 5 tervezett (kb. 54%).
 
     <progress value="54" max="100" style="width: 100%; height: 10px;"></progress>
 
-    A teljes tananyagtár készültsége: **kb. 54%**
+## 🎒 Évfolyamok
 
-## ✅ Elkészült
+Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamnak külön **elméleti** és **gyakorlati** tananyaga lesz.
+
+| Évfolyam | Elmélet | Gyakorlat |
+| :---: | :--- | :--- |
+| **9.** | ✅ [**Programozási alapok elmélet**](9.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20elm%C3%A9let/01.md)<br><small>18/18 óra · elkészült: 2026.12.09.</small> | ⏸️ Tervezett |
+| **10.** | ⏸️ Tervezett | ⏸️ Tervezett |
+| **11.** | ⏸️ Tervezett | ⏸️ Tervezett |
+| **12.** | ⏸️ Tervezett | ⏸️ Tervezett |
+| **13.** | ⏸️ Tervezett | ⏸️ Tervezett |
+
+## 📚 Témakörök
+
+Évfolyamtól független, átfogó tananyagok egy-egy nyelvhez vagy területhez. Az évfolyamok órai anyagai gyakran ezekre hivatkoznak a részletes magyarázatért.
+
+### ✅ Elkészült
 
 | | Tantárgy / Modul | Kezdés | Befejezés | Fókusz / Célkitűzés |
 | :---: | :--- | :---: | :---: | :--- |
@@ -19,14 +37,14 @@ Ezen az oldalon követheted, hogy az egyes tantárgyak és témakörök digitál
 | 🎓 | **Ágazati alapvizsga felkészítő** 🔒 | 2026.08.08 | 2026.08.08 | Magabiztos vizsgaeredmény |
 | 🏁 | **Szakmai vizsga felkészítő** 🔒 | 2026.08.16 | 2026.08.16 | Magabiztos, sikeres szakmai vizsga |
 
-## ⏳ Folyamatban
+### ⏳ Folyamatban
 
 | | Tantárgy / Modul | Kezdés | Állapot | Fókusz / Célkitűzés |
 | :---: | :--- | :---: | :---: | :--- |
 | 🐍 | [**Python programozás**](Python/0.00.md) | 2026.07.23 | **99%**<br><progress value="99" max="100" style="width: 80px; height: 8px;"></progress> | Szintaktika, adatkezelés, tiszta kód |
 | 🧱 | [**OOP programozás**](OOP%20elm%C3%A9let/a.md) | 2026.09.10 | **50%**<br><progress value="50" max="100" style="width: 80px; height: 8px;"></progress> | Objektumorientált szemlélet, osztályok és tervezés |
 
-## ⏸️ Tervezett
+### ⏸️ Tervezett
 
 | | Tantárgy / Modul | Fókusz / Célkitűzés |
 | :---: | :--- | :--- |
@@ -46,6 +64,7 @@ Ezen az oldalon követheted, hogy az egyes tantárgyak és témakörök digitál
 
 ## Legutóbbi változások
 
+- **2026.12.09.** – Elkészült a **9. évfolyam Programozási alapok elmélet** tananyaga: mind a 18 óra a tanmenet szerint, folyamatábrákkal és gyakorló feladatokkal. Új menüpont: **9. évfolyam**.
 - **2026.12.09.** – Elkészült a teljes **HTML** tananyag: 9 lecke és egy vizsgaszerű év végi projektfeladat. Az oldal új, gyorsabb motorra (Zensical) költözött, jobb kereséssel.
 - **2026.09.10.** – Elindult az **OOP programozás** elméleti tananyaga.
 - **2026.08.17.** – Elkészült a **GitHub alapok** modul és a jegyzetkészítői útmutató.

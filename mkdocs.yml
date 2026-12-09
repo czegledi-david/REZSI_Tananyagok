@@ -28,7 +28,8 @@ plugins:
   - search
   - glightbox
   - blog:
-     archive: false
+      archive: false
+      categories: false
 markdown_extensions:
   - admonition
   - pymdownx.details

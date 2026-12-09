@@ -1,63 +1,172 @@
 # IT Oktatási Portál & Tananyagok
 
-Ez a repozitórium az informatikai, webfejlesztési és programozási kurzusaimhoz készült hivatalos tudásbázis. A dokumentációs portál egy modern, könnyen áttekinthető felületen gyűjti össze az elméleti jegyzeteket, a kódolási alapokat és a gyakorló feladatsorokat.
+**Élő oldal: [tananyagok.czegledidavid.com](https://tananyagok.czegledidavid.com)**
+
+Ez a repozitórium az informatikai, webfejlesztési és programozási kurzusaim tudásbázisa. Az oldal egy helyen gyűjti össze az elméleti jegyzeteket, a kódolási alapokat, a gyakorló feladatsorokat és a vizsgafelkészítő anyagokat.
 
 ## Kinek készült?
 
-Ez a portál **elsősorban a Remenyikes diákok számára** készült. 
-A fő célja, hogy a tanórákon, szakkörökön vagy az informatikai táborokban leadott anyagok, az órai vázlatok és a vizsgakövetelmények egyetlen, bárhonnan elérhető helyen legyenek. 
+Az oldal **elsősorban a Remenyikes diákoknak** készült. A célja, hogy a tanórákon, szakkörökön és informatikai táborokban leadott anyagok, az órai vázlatok és a vizsgakövetelmények egyetlen, bárhonnan elérhető helyen legyenek.
 
-Természetesen a tudás mindenkié – így ha nem vagy a diákcsoportok tagja, de érdekel a programozás és a fejlesztés világa, te is bátran használhatod a segédanyagokat önálló tanuláshoz!
+A tudás mindenkié: ha nem vagy a diákcsoportok tagja, de érdekel a programozás, te is bátran használhatod az anyagokat önálló tanuláshoz.
 
 ## Mit találsz az oldalon?
 
-A portál úgy lett felépítve, hogy a lehető legnagyobb segítséget nyújtsa a tanulásban:
-* **Lépésről lépésre felépített elmélet:** A legkisebb alapoktól a haladó algoritmusokig, emberi nyelven, érthető példákkal elmagyarázva.
-* **Gyakorló feladatsorok:** Minden nagyobb blokk végén kihívások várnak, hogy azonnal próbára is tedd, amit megtanultál.
-* **Másolható kódrészletek:** A példakódok egyetlen gombnyomással a vágólapra tehetők, így könnyen kipróbálhatod őket a saját szerkesztődben (pl. Visual Studio Code).
-* **Színes kiemelések és tippek:** A gyakori buktatókra és a legjobb programozói gyakorlatokra (Best Practices) külön kiemelések hívják fel a figyelmet.
-
-## A motorháztető alatt
-
-A tananyagok egy egyszerű és letisztult Markdown (`.md`) formátumban íródtak, a weboldal megjelenítéséért pedig a [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) keretrendszer felel. Ez biztosítja a gyors működést, a reszponzív (mobilon is tökéletesen olvasható) dizájnt, a kényelmes beépített keresőt és az éjszakai (Dark) módot a kódoláshoz.
+- **Lépésről lépésre felépített elmélet:** az alapoktól a haladó algoritmusokig, érthető nyelven, példákkal.
+- **Gyakorló feladatsorok:** a nagyobb fejezetek végén feladatok várnak, hogy rögtön ki is próbáld, amit megtanultál.
+- **Másolható kódrészletek:** a példakódok egy kattintással a vágólapra tehetők.
+- **Kiemelések és tippek:** a gyakori buktatókra és a jó programozói gyakorlatokra külön dobozok hívják fel a figyelmet.
+- **Gyors keresés:** a **Ctrl+K** megnyitja a keresőt, amely alfejezet pontossággal mutatja meg, hol szerepel a keresett szó.
+- **Sötét mód** és mobilon is jól olvasható felület.
 
 ---
 
-## 🛠️ Lokális fejlesztés és szerkesztés (Contributor Guide)
+## A motorháztető alatt
 
-Ha szeretnéd a saját gépeden is futtatni és szerkeszteni a weblapot (például ha te is csatlakozol a jegyzetkészítő csapathoz), az alábbi lépésekkel tudod felépíteni a környezetet:
+| Rész | Mivel készül |
+|---|---|
+| Tartalom | Markdown (`.md`) fájlok a `docs/` mappában |
+| Weboldal-generátor | [Zensical](https://zensical.org) (a Material for MkDocs csapatának utódprojektje) |
+| Beállítások | `mkdocs.yml` (a Zensical közvetlenül olvassa) |
+| Menüsorrend | `docs/.nav.yml` |
+| Build és élesítés | GitHub Actions (`.github/workflows/deploy.yml`) |
+| Tárhely | Rackhost, a domain a Cloudflare-nél |
 
-### 1. A kód letöltése
-Nyisd meg a terminált, és klónozd le a repozitóriumot:
+**Hogyan kerül fel egy változtatás az oldalra?** Minden `main` ágra pusholt commit után a GitHub Actions lebuildeli az oldalt, és FTPS-en feltölti a tárhelyre. Csak a megváltozott fájlok mennek fel, így egy új lecke pár percen belül élesben van. A futás állapota a repó **Actions** fülén követhető.
+
+> Az oldal 2026 decemberéig Material for MkDocs-szal készült. Mivel annak támogatása 2027 májusában megszűnik, átállt a Zensicalra. A tartalom és a Markdown-szintaxis nem változott.
+
+### Mappaszerkezet
+
+```
+REZSI_Tananyagok/
+├── docs/                    ← minden tartalom itt van
+│   ├── .nav.yml             ← a bal oldali menü sorrendje
+│   ├── index.md             ← kezdőoldal
+│   ├── C#/, Python/, ...    ← tananyagok témakörönként
+│   ├── blog/posts/          ← Hírek és Közlemények bejegyzései
+│   ├── images/, python_images/
+│   └── files/               ← letölthető fájlok (PDF, feladatok)
+├── deploy/.htaccess         ← szerverbeállítások (404 oldal, gyorsítótár)
+├── .github/workflows/       ← automatikus build és feltöltés
+├── mkdocs.yml               ← az oldal beállításai
+└── requirements.txt         ← a szükséges Python-csomag (zensical)
+```
+
+---
+
+## Lokális futtatás és szerkesztés
+
+Ha a saját gépeden szeretnéd futtatni és szerkeszteni az oldalt (például jegyzetkészítőként), ezekkel a lépésekkel tudod beállítani a környezetet. Python 3.11 vagy újabb kell hozzá.
+
+### 1. A repó letöltése
+
 ```bash
 git clone https://github.com/czegledi-david/REZSI_Tananyagok
 cd REZSI_Tananyagok
 ```
 
-### 2. Virtuális környezet létrehozása (Ajánlott)
-Hogy ne keveredjenek a csomagok a gépeden, hozz létre egy izolált Python környezetet:
-```bash
-# Létrehozás
-python3 -m venv venv
+### 2. Virtuális környezet létrehozása és aktiválása
 
-# Aktiválás Mac/Linux alatt:
-source venv/bin/activate
-# Aktiválás Windows alatt:
-venv\Scripts\activate
+```bash
+python -m venv venv
 ```
+
+Aktiválás (a rendszerednek megfelelő sort válaszd):
+
+```bash
+source venv/Scripts/activate     # Windows, Git Bash
+venv\Scripts\Activate.ps1        # Windows, PowerShell
+source venv/bin/activate         # macOS / Linux
+```
+
+Ha sikerült, a parancssor elején megjelenik a `(venv)` felirat.
 
 ### 3. Függőségek telepítése
-Az oldal megjelenítéséhez és az extra funkciókhoz (letöltés, képnagyítás, menürendszer) fel kell telepíteni az MkDocs csomagjait:
+
 ```bash
-pip install mkdocs-material mkdocs-awesome-pages-plugin mkdocs-glightbox mkdocs-pdf
+pip install -r requirements.txt
 ```
 
-### 4. Szerver indítása
-Indítsd el a lokális szervert:
+### 4. Az oldal indítása
+
 ```bash
-mkdocs serve
+zensical serve
 ```
-A weboldal most már elérhető a böngésződben a `http://127.0.0.1:8000` címen. Ha bármit módosítasz az `.md` fájlokban, az oldal automatikusan frissülni fog.
+
+Az oldal ezután a **http://localhost:8000** címen érhető el. Ha módosítasz és elmentesz egy `.md` fájlt, a böngésző magától frissül. Leállítás: **Ctrl+C**.
+
+Legközelebb már csak a 2. lépés aktiválása és a `zensical serve` kell.
 
 ---
-**Készítette:** Czeglédi Dávid
+
+## Tartalom hozzáadása
+
+### Új lecke
+
+1. Hozd létre az `.md` fájlt a megfelelő témakör mappájában (pl. `docs/C#/5. Összetett Adatszerkezetek/5.07_ora.md`).
+2. A fájl első sora legyen a lecke címe: `# 5.7. Lecke címe`. Ez jelenik meg a menüben is.
+3. A képeket az `images/` (Python-anyagoknál a `python_images/`) mappába tedd, és relatív úttal hivatkozz rájuk.
+
+### Új témakör (mappa)
+
+Az új mappák maguktól megjelennek a menü végén. Ha máshova szeretnéd tenni, vedd fel a kívánt helyre a `docs/.nav.yml` listájában.
+
+### Új hír
+
+Hozz létre egy új fájlt a `docs/blog/posts/` mappában, a tetején a dátummal:
+
+```markdown
+---
+date: 2026-12-09
+---
+
+# A hír címe
+
+Rövid bevezető, ez látszik a hírlistában.
+
+<!-- more -->
+
+A hír folytatása.
+```
+
+### Hasznos Markdown-elemek
+
+```markdown
+!!! example "12. feladat"
+    Feladatleírás doboz.
+
+!!! tip "Tipp"
+    Kiemelt tipp doboz.
+
+!!! warning "Figyelem"
+    Gyakori buktató.
+
+??? success "Megoldás (kattints a megnyitáshoz)"
+    Lenyitható doboz, például feladatmegoldásokhoz.
+
+- [x] Kész feladat
+- [ ] Még hátralévő feladat
+```
+
+---
+
+## Közreműködés
+
+Ha hibát találsz, vagy jegyzetkészítőként szeretnél tartalmat hozzáadni:
+
+1. Készíts egy saját ágat (vagy ha nincs írási jogod, egy **fork**ot a repóról):
+   ```bash
+   git checkout -b python-fuggvenyek-javitas
+   ```
+2. Végezd el a módosítást, és ellenőrizd a `zensical serve`-vel, hogy jól jelenik-e meg.
+3. Commitolj kis, jól elnevezett lépésekben (pl. `Python: 7.3 lecke elírásainak javítása`).
+4. Pushold az ágat, és nyiss egy **Pull Requestet** a `main` felé. Átnézés után beolvasztom, és automatikusan élesedik.
+
+> A `main` ágra kerülő minden változtatás azonnal kikerül az élő oldalra, ezért oda csak kipróbált tartalmat érdemes pusholni.
+
+Az ötleteket és hibajelentéseket a repó **Issues** fülén is várom.
+
+---
+
+**Készítette:** Czeglédi Dávid · [czegledidavid.com](https://czegledidavid.com)

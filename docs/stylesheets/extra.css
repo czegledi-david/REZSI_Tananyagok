@@ -19,3 +19,9 @@
     font-weight: 700;
     padding-bottom: 0.4em;
 }
+
+/* A sok (pl. 8) oszlopos táblázatok (számrendszerek) is elférjenek asztali nézetben:
+   a téma alapból min. 5rem széles fejléccellákat kér. */
+.md-typeset table:not([class]) th {
+    min-width: 0;
+}

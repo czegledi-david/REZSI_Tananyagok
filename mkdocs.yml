@@ -24,10 +24,9 @@ extra:
       link: https://github.com/czegledi-david
       name: GitHub repo
 plugins:
-  - awesome-pages
+  - awesome-nav
   - search
   - glightbox
-  - mkdocs-pdf
   - blog:
      archive: false
 markdown_extensions:

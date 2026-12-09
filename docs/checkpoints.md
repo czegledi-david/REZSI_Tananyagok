@@ -1,35 +1,56 @@
 # Mérföldkövek és Haladás
 
-Ezen az oldalon nyomon követheted, hogy az egyes tantárgyak és témakörök digitális tananyagai milyen készültségi szinten állnak a Remenyik Zsigmond Technikum diákjai számára.
+Ezen az oldalon követheted, hogy az egyes tantárgyak és témakörök digitális tananyagai milyen készültségi szinten állnak. A már elérhető tananyagok nevére kattintva rögtön az első leckéhez jutsz.
 
-| 💡 Téma | Tantárgy / Modul | Kezdés | Befejezés | Állapot | Fókusz / Célkitűzés |
-| :---: | :--- | :---: | :---: | :---: | :--- |
-| 🚀 | **C# Programozás Alapok** | 2026.07.23 | 2026.07.24 | ✅ **100%** | Stabil alaptudás, OOP és GUI rutin |
-| 🐍 | **Python Programozás** | 2026.07.23 | - | ⏳ **99%**<br><progress value="99" max="100" style="width: 80px; height: 8px;"></progress> | Szintaktika, adatkezelés, tiszta kód |
-| 🌐 | **HTML** | 2026.07.25 | - | ⏳ **5%**<br><progress value="5" max="100" style="width: 80px; height: 8px;"></progress> | Stabil és szemantikus webes struktúrák |
-| 🎨 | **CSS** | Tervezve | - | ⏸️ **0%**<br><progress value="0" max="100" style="width: 80px; height: 8px;"></progress> | Modern, reszponzív design építése |
-| ⚡ | **Javascript** | Tervezve | - | ⏸️ **0%**<br><progress value="0" max="100" style="width: 80px; height: 8px;"></progress> | Interaktivitás és kliensoldali logika |
-| 📊 | **Adatbázis Kezelés** | Tervezve | - | ⏸️ **0%**<br><progress value="0" max="100" style="width: 80px; height: 8px;"></progress> | Elmélet és Alap lekérdezések |
-| 🎓 | **Ágazati alapvizsga felkészítő** | 2026.08.08 | 2026.08.08 | ✅ **100%** | Magabiztos vizsgaeredmény<br>*(Csak vizsgaidőszakban elérhető!)* 🔒 |
-| 🏁 | **Szakmai Vizsga felkészítő** | 2026.08.16 | 2026.08.16 | ✅ **100%** | Magabiztos, sikeres vizsgaeredmény<br>*(Csak vizsgaidőszakban elérhető!)* 🔒 | 
-| 🧩 | **Elemi Programozási tételek** | Tervezve | - | ⏸️ **0%**<br><progress value="0" max="100" style="width: 80px; height: 8px;"></progress> | Algoritmikus gondolkodás fejlesztése |
-| 🧱 | **OOP Programozás** | 2026.09.10 | - | ⏳ **0%**<br><progress value="0" max="100" style="width: 80px; height: 8px;"></progress> | Objektumorientált szemlélet, osztályok és tervezés |
-| 🐧 | **Linux alapok** | Tervezve | - | ⏸️ **0%**<br><progress value="0" max="100" style="width: 80px; height: 8px;"></progress> | Parancssoros (CLI) magabiztosság |
-| 🐙 | **GitHub alapok** | 2026.08.17 | 2026.08.17 | ✅ **100%** | Verziókövetés, kollaboráció és portfólió építés |
+!!! abstract "Összesítés"
+    **12 modulból 5 elkészült, 2 folyamatban, 5 tervezett.**
 
+    <progress value="54" max="100" style="width: 100%; height: 10px;"></progress>
+
+    A teljes tananyagtár készültsége: **kb. 54%**
+
+## ✅ Elkészült
+
+| | Tantárgy / Modul | Kezdés | Befejezés | Fókusz / Célkitűzés |
+| :---: | :--- | :---: | :---: | :--- |
+| 🚀 | [**C# programozás alapjai**](C%23/00_ora.md) | 2026.07.23 | 2026.07.24 | Stabil alaptudás, algoritmusok, Windows Forms és WPF rutin |
+| 🌐 | [**HTML**](HTML/0.00.md) | 2026.07.25 | 2026.12.09 | Szemantikus weboldalszerkezet, táblázatok, űrlapok, validálás, vizsgaszerű projektfeladat |
+| 🐙 | [**GitHub alapok**](Github%20Alapok/1.md) | 2026.08.17 | 2026.08.17 | Verziókövetés, együttműködés és portfólióépítés |
+| 🎓 | **Ágazati alapvizsga felkészítő** 🔒 | 2026.08.08 | 2026.08.08 | Magabiztos vizsgaeredmény |
+| 🏁 | **Szakmai vizsga felkészítő** 🔒 | 2026.08.16 | 2026.08.16 | Magabiztos, sikeres szakmai vizsga |
+
+## ⏳ Folyamatban
+
+| | Tantárgy / Modul | Kezdés | Állapot | Fókusz / Célkitűzés |
+| :---: | :--- | :---: | :---: | :--- |
+| 🐍 | [**Python programozás**](Python/0.00.md) | 2026.07.23 | **99%**<br><progress value="99" max="100" style="width: 80px; height: 8px;"></progress> | Szintaktika, adatkezelés, tiszta kód |
+| 🧱 | [**OOP programozás**](OOP%20elm%C3%A9let/a.md) | 2026.09.10 | **50%**<br><progress value="50" max="100" style="width: 80px; height: 8px;"></progress> | Objektumorientált szemlélet, osztályok és tervezés |
+
+## ⏸️ Tervezett
+
+| | Tantárgy / Modul | Fókusz / Célkitűzés |
+| :---: | :--- | :--- |
+| 🎨 | **CSS** | Formázás, reszponzív design, media queryk és Bootstrap alapok, a HTML-tananyagra építve |
+| ⚡ | **JavaScript** | Interaktivitás és kliensoldali logika |
+| 🧩 | **Elemi programozási tételek** | Algoritmikus gondolkodás fejlesztése |
+| 📊 | **Adatbázis-kezelés** | Adatbázis-elmélet és alapvető SQL-lekérdezések |
+| 🐧 | **Linux alapok** | Magabiztos parancssoros (CLI) munka |
 
 ---
 
-> 📌 **Oktatói megjegyzés:** 
-> A fenti dátumok az aktuális óraszámoktól és a csoport haladási tempójától függően rugalmasan változhatnak. A minőség és a megértés mindig fontosabb a sebességnél!
+!!! note "Oktatói megjegyzés"
+    A dátumok az aktuális óraszámoktól és a csoport haladási tempójától függően rugalmasan változhatnak. A minőség és a megértés mindig fontosabb a sebességnél!
 
-> 🔒 **Időszakos tartalmak:**
-> A vizsgafelkészítő anyagok és megoldások az év nagy részében rejtve vannak, és kizárólag a célzott vizsgafelkészülés időszakában válnak elérhetővé a portálon.
+!!! info "🔒 Időszakos tartalmak"
+    A vizsgafelkészítő anyagok és a megoldások az év nagy részében rejtve vannak, és csak a vizsgafelkészülés időszakában válnak elérhetővé.
 
-> *Utolsó frissítés: 2026. augusztus 17.*
+## Legutóbbi változások
 
-<!--
-⏳
-📊
-🧱
----->
+- **2026.12.09.** – Elkészült a teljes **HTML** tananyag: 9 lecke és egy vizsgaszerű év végi projektfeladat. Az oldal új, gyorsabb motorra (Zensical) költözött, jobb kereséssel.
+- **2026.09.10.** – Elindult az **OOP programozás** elméleti tananyaga.
+- **2026.08.17.** – Elkészült a **GitHub alapok** modul és a jegyzetkészítői útmutató.
+- **2026.08.16.** – Felkerült a **szakmai vizsga** felkészítő anyaga.
+- **2026.08.08.** – Felkerült az **ágazati alapvizsga** felkészítő anyaga.
+- **2026.07.24.** – Elkészült a teljes **C#** és a **Python** tananyag első változata.
+
+*Utolsó frissítés: 2026. december 9.*

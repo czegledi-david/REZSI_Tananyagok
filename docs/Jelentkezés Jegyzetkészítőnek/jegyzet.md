@@ -64,7 +64,7 @@ Mivel a tananyag hivatalos portáljára nem írhatsz bele közvetlenül, a fejle
 ### 2. Töltsd le a gépedre (Clone)
 Nyiss egy terminált vagy VS Code-ot, és töltsd le a *saját* másolatodat:
 ```bash
-git clone [https://github.com/](https://github.com/)<a-te-felhasznaloneved>/REZSI_Tananyagok.git
+git clone https://github.com/<a-te-felhasznaloneved>/REZSI_Tananyagok.git
 cd REZSI_Tananyagok
 ```
 

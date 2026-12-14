@@ -3,9 +3,9 @@
 Ezen az oldalon követheted, hogy az egyes évfolyamok és témakörök digitális tananyagai milyen készültségi szinten állnak. A már elérhető tananyagok nevére kattintva rögtön az első órához vagy leckéhez jutsz.
 
 !!! abstract "Összesítés"
-    **🎒 Évfolyamok:** 10 tantárgyból (5 évfolyam × elmélet és gyakorlat) **3 elkészült**.
+    **🎒 Évfolyamok:** 10 tantárgyból (5 évfolyam × elmélet és gyakorlat) **4 elkészült**.
 
-    <progress value="30" max="100" style="width: 100%; height: 10px;"></progress>
+    <progress value="40" max="100" style="width: 100%; height: 10px;"></progress>
 
     **📚 Témakörök:** 12 modulból **5 elkészült**, 2 folyamatban, 5 tervezett (kb. 54%).
 
@@ -20,7 +20,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 | **9.** | ✅ [**Programozási alapok elmélet**](9.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20elm%C3%A9let/01.md)<br><small>18/18 óra · elkészült: 2026.12.09.</small> | ✅ [**Programozási alapok gyakorlat**](9.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/01.md)<br><small>54/54 óra · elkészült: 2026.12.09.</small> |
 | **10.** | ⏸️ Tervezett | ⏸️ Tervezett |
 | **11.** | ⏸️ Tervezett | ⏸️ Tervezett |
-| **12.** | ✅ [**Asztali alkalmazások fejlesztése elmélet**](12.%20%C3%A9vfolyam/Asztali%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20elm%C3%A9let/01.md)<br><small>36/36 óra · elkészült: 2026.12.10.</small> | ⏸️ Tervezett |
+| **12.** | ✅ [**Asztali alkalmazások fejlesztése elmélet**](12.%20%C3%A9vfolyam/Asztali%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20elm%C3%A9let/01.md)<br><small>36/36 óra · elkészült: 2026.12.10.</small> | ✅ [**Asztali alkalmazások fejlesztése gyakorlat**](12.%20%C3%A9vfolyam/Asztali%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20gyakorlat/001.md)<br><small>108/108 óra · elkészült: 2026.12.14.</small> |
 | **13.** | ⏸️ Tervezett | ⏸️ Tervezett |
 
 ## 📚 Témakörök
@@ -64,6 +64,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 
 ## Legutóbbi változások
 
+- **2026.12.14.** – Elkészült a **12. évfolyam Asztali alkalmazások fejlesztése gyakorlat** tananyaga: mind a 108 óra feladatokkal és lecsukható megoldásokkal – C# konzolos gyakorlás, OOP, fájlkezelés, egy autókölcsönző esettanulmány konzolon és WPF-ben, végül önálló záróprojekt értékelési szempontokkal. A feladatokhoz letölthető adatfájlok tartoznak.
 - **2026.12.10.** – Elkészült a **12. évfolyam Asztali alkalmazások fejlesztése elmélet** tananyaga: mind a 36 óra C# és WPF alapon (ahol érdekes, Java-összevetéssel), a .NET működésétől az OOP-n és az eseményvezérelt programozáson át az UML-ig, minden óra végén ellenőrző kérdésekkel és kódolvasási feladatokkal. Új menüpont: **12. évfolyam**.
 - **2026.12.09.** – Elkészült a **9. évfolyam Programozási alapok gyakorlat** tananyaga: mind az 54 óra, a LightBottól a Scratch-en és az App Inventoron át a saját weboldal elkészítéséig, év végi projekttel.
 - **2026.12.09.** – Elkészült a **9. évfolyam Programozási alapok elmélet** tananyaga: mind a 18 óra a tanmenet szerint, folyamatábrákkal és gyakorló feladatokkal. Új menüpont: **9. évfolyam**.

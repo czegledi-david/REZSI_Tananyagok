@@ -33,7 +33,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 | :---: | :--- | :---: | :---: | :--- |
 | 🚀 | [**C# programozás alapjai**](C%23/00_ora.md) | 2026.07.23 | 2026.07.24 | Stabil alaptudás, algoritmusok, Windows Forms és WPF rutin |
 | 🌐 | [**HTML**](HTML/0.00.md) | 2026.07.25 | 2026.12.09 | Szemantikus weboldalszerkezet, táblázatok, űrlapok, validálás, vizsgaszerű projektfeladat |
-| 🐙 | [**GitHub alapok**](Github%20Alapok/1.md) | 2026.08.17 | 2026.08.17 | Verziókövetés, együttműködés és portfólióépítés |
+| 🐙 | [**GitHub alapok**](Github%20Alapok/1.md) | 2026.08.17 | 2026.12.14 | Verziókövetés: feltöltés, letöltés, ágak, fork és pull request (5 lecke) |
 | 🎓 | **Ágazati alapvizsga felkészítő** 🔒 | 2026.08.08 | 2026.08.08 | Magabiztos vizsgaeredmény |
 | 🏁 | **Szakmai vizsga felkészítő** 🔒 | 2026.08.16 | 2026.08.16 | Magabiztos, sikeres szakmai vizsga |
 
@@ -64,6 +64,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 
 ## Legutóbbi változások
 
+- **2026.12.14.** – Átdolgoztuk a **GitHub alapok** fejezetet: 5 lecke a beállítástól a feltöltésen, letöltésen és az ütközések feloldásán át az ágakig, a forkolásig és a pull requestig, gyakorló feladatokkal és összefoglaló puskával.
 - **2026.12.14.** – Frissült a **Fontos Linkek** oldal: aktuális verziók (Visual Studio 2026, .NET 10, Python 3.15 az új telepítéskezelővel, XAMPP 8.5), XAMPP-hibaelhárítás, adatbázis-elérés C#-ból és Pythonból, dokumentációk és gyakorló oldalak.
 - **2026.12.14.** – Elkészült a **10. évfolyam Programozási alapok elmélet** tananyaga: mind a 18 óra Pythonban, a változóktól és adattípusoktól a stringeken, elágazásokon és ciklusokon át a listákig, futtatható példákkal, folyamatábrákkal, minden óra végén ellenőrző kérdésekkel és kódolvasási feladattal, mintadolgozattal. Új menüpont: **10. évfolyam**.
 - **2026.12.14.** – Elkészült a **12. évfolyam Asztali alkalmazások fejlesztése gyakorlat** tananyaga: mind a 108 óra feladatokkal és lecsukható megoldásokkal – C# konzolos gyakorlás, OOP, fájlkezelés, egy autókölcsönző esettanulmány konzolon és WPF-ben, végül önálló záróprojekt értékelési szempontokkal. A feladatokhoz letölthető adatfájlok tartoznak.

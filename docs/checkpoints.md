@@ -64,6 +64,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 
 ## Legutóbbi változások
 
+- **2026.12.14.** – Frissült a **Fontos Linkek** oldal: aktuális verziók (Visual Studio 2026, .NET 10, Python 3.15 az új telepítéskezelővel, XAMPP 8.5), XAMPP-hibaelhárítás, adatbázis-elérés C#-ból és Pythonból, dokumentációk és gyakorló oldalak.
 - **2026.12.14.** – Elkészült a **10. évfolyam Programozási alapok elmélet** tananyaga: mind a 18 óra Pythonban, a változóktól és adattípusoktól a stringeken, elágazásokon és ciklusokon át a listákig, futtatható példákkal, folyamatábrákkal, minden óra végén ellenőrző kérdésekkel és kódolvasási feladattal, mintadolgozattal. Új menüpont: **10. évfolyam**.
 - **2026.12.14.** – Elkészült a **12. évfolyam Asztali alkalmazások fejlesztése gyakorlat** tananyaga: mind a 108 óra feladatokkal és lecsukható megoldásokkal – C# konzolos gyakorlás, OOP, fájlkezelés, egy autókölcsönző esettanulmány konzolon és WPF-ben, végül önálló záróprojekt értékelési szempontokkal. A feladatokhoz letölthető adatfájlok tartoznak.
 - **2026.12.10.** – Elkészült a **12. évfolyam Asztali alkalmazások fejlesztése elmélet** tananyaga: mind a 36 óra C# és WPF alapon (ahol érdekes, Java-összevetéssel), a .NET működésétől az OOP-n és az eseményvezérelt programozáson át az UML-ig, minden óra végén ellenőrző kérdésekkel és kódolvasási feladatokkal. Új menüpont: **12. évfolyam**.

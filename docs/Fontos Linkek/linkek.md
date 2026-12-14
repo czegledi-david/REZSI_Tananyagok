@@ -1,6 +1,6 @@
 # Szükséges szoftverek és hasznos linkek
 
-Az otthoni gyakorláshoz és a házi feladatokhoz ugyanazokat a programokat érdemes feltenned, amelyeket az órákon is használunk. Minden itt felsorolt program **ingyenes**, és mindegyikhez a **hivatalos** letöltőoldalt linkeltük – más oldalakról ne tölts le telepítőt!
+Az otthoni gyakorláshoz és a házi feladatokhoz ugyanazokat a programokat érdemes feltenned, amelyeket az órákon is használunk. Minden itt felsorolt program **ingyenes**, és mindegyiknél a **hivatalos** letöltőoldal linkje szerepel – más oldalakról ne tölts le telepítőt!
 
 !!! info "Utoljára ellenőrizve: 2026. december 14."
     A verziószámok ehhez a dátumhoz képest érvényesek. A programok rendszeresen frissülnek – ha nálad már újabb verzió jelenik meg, nyugodtan azt telepítsd.

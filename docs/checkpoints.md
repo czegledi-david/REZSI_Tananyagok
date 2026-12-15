@@ -35,7 +35,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 | 🌐 | [**HTML**](HTML/0.00.md) | 2026.07.25 | 2026.12.09 | Szemantikus weboldalszerkezet, táblázatok, űrlapok, validálás, vizsgaszerű projektfeladat |
 | 🐙 | [**GitHub alapok**](Github%20Alapok/1.md) | 2026.08.17 | 2026.12.14 | Verziókövetés: feltöltés, letöltés, ágak, fork és pull request (5 lecke) |
 | 🎓 | **Ágazati alapvizsga felkészítő** 🔒 | 2026.08.08 | 2026.08.08 | Magabiztos vizsgaeredmény |
-| 🏁 | **Szakmai vizsga felkészítő** 🔒 | 2026.08.16 | 2026.08.16 | Magabiztos, sikeres szakmai vizsga |
+| 🏁 | [**Szakmai vizsga felkészítő**](Szakmai%20Vizsga/1.00_ora.md) | 2026.08.16 | folyamatosan bővül | Magabiztos, sikeres szakmai vizsga: kidolgozott vizsgafeladatok konzolos, Windows Forms és WPF megoldással |
 
 ### ⏳ Folyamatban
 
@@ -64,6 +64,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 
 ## Legutóbbi változások
 
+- **2026.12.15.** – Megnyílt a **Szakmai vizsga felkészítő** rész az első kidolgozott feladatsorral: **Pékség – sütés és eladás** (C# asztali alkalmazásfejlesztés). Feladatonként kidolgozott konzolos megoldás, Windows Forms megoldás a feladatlap szerinti vezérlőkkel, valamint WPF-változat a két technológia összevetésével; letölthető adatfájl és feladatlap.
 - **2026.12.15.** – Elkészült a **13. évfolyam Asztali és mobil alkalmazások fejlesztése és tesztelése gyakorlat** tananyaga: mind a 154 óra – OOP-feladatok, adatszerkezetek és algoritmusok futásidő-méréssel, tiszta kód, Aknakereső és Tetris lépésenként, csapatmunka GitHubon, tesztelés MSTesttel (unit-, modul-, integrációs, rendszer- és átvételi tesztek, Moq), Android-alkalmazások React Native-val és Expóval (környezet, APK, felület, navigáció, HTTP és saját ASP.NET Core REST API, JSON, gyorsítótár, Jest-tesztek), végül a vizsgaremek leírása ütemtervvel, beadandó-ellenőrzőlistával és angol bemutatóra felkészítéssel. Minden feladathoz lecsukható megoldás tartozik, a kódok és tesztek lefuttatva.
 - **2026.12.15.** – Elkészült a **13. évfolyam Asztali és mobil alkalmazások fejlesztése és tesztelése elmélet** tananyaga: mind a 62 óra – haladó OOP, algoritmusok, tiszta kód, unit tesztelés MSTesttel, mobilfejlesztés React Native-val és Expóval (TypeScript, Expo Router, Jest), végül egy 12 órás projektmunka a követelményektől a kiadásig. Ahol hasznos, Java- vagy TypeScript-összevetéssel, minden óra végén ellenőrző kérdésekkel és kódolvasási feladattal. Új menüpont: **13. évfolyam**.
 - **2026.12.14.** – Megújult a **GitHub alapok** fejezet: 5 lecke a beállítástól a feltöltésen, letöltésen és az ütközések feloldásán át az ágakig, a forkolásig és a pull requestig, gyakorló feladatokkal és összefoglaló puskával.

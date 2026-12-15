@@ -1,34 +1,153 @@
-# Programozási Tananyagok Oldala
+---
+hide:
+  - toc
 ---
 
-Ezek a digitális segédanyagok elsősorban a **Remenyik Zsigmond Technikum** diákjai számára készültek, azzal a céllal, hogy támogassák az órai munkát, az önálló gyakorlást és az otthoni felkészülést. Természetesen a leírások bárki más számára is hasznosak lehetnek, aki most ismerkedik a szoftverfejlesztés világával.
+<div class="fooldal-hero" markdown>
 
-Ezen az oldalon a kurzusaimhoz tartozó elméleti jegyzeteket, feladatokat, valamint a megoldásokat gyűjtöttem egybe.
+# Programozási tananyagok
 
-### 📚 Elérhető tananyagok
+Órai jegyzetek, gyakorló feladatok kidolgozott megoldással és vizsgafelkészítő anyagok a **Remenyik Zsigmond Technikum** (Füzesabony) diákjainak – a 9. évfolyam első algoritmusaitól a 13. évfolyam vizsgaremekéig.
 
-A bal oldali menüsorban (vagy mobilon a bal felső menü ikonra kattintva) tudsz navigálni az évfolyamok és a programozási nyelvek között. Jelenleg az alábbi témakörökben találsz anyagokat:
+[Évfolyamok ↓](#evfolyamok){ .md-button .md-button--primary } [Mérföldkövek és haladás](checkpoints.md){ .md-button }
 
-*   **C# Programozás:** A .NET keretrendszer, a C# nyelv alapjai, vezérlési szerkezetek, tömbök, és a klasszikus programozási tételek.
-*   **Python:** Alapozó feladatok, adatkezelés és scriptek.
-*   **HTML, CSS, Javascript:** Alapok
-*   **Vizsga felkészítők:** Két legfontosabb vizsgára való felkészítés
-*   *(Itt tudsz szemlézni a jövendőbeli nyelvek közt: [Tantárgyak](https://tananyagok.czegledidavid.com/checkpoints/))*
+</div>
 
-!!! tip "Hogyan használd az oldalt?"
-    Minden nagyobb fejezet végén találsz **gyakorló feladatokat**. Javaslom, hogy a megoldásokat ne csak olvasd, hanem próbáld meg magad is begépelni és lefuttatni a saját fejlesztői környezetedben! 
-    A kódblokkok jobb felső sarkában található másolás ikonnal viszont egyetlen kattintással a vágólapra teheted a hosszabb mintapéldákat.
+<div class="fooldal-szamok" markdown>
 
----
+<div markdown>**7**<br>évfolyamtantárgy</div>
+<div markdown>**450**<br>kidolgozott óra</div>
+<div markdown>**6**<br>témakör és segédlet</div>
+<div markdown>**1**<br>vizsgafeladatsor</div>
 
-### 🌐 Kapcsolat és Projektek
+</div>
 
-A tananyagok mellett a különböző iskolai és saját projektjeim forráskódjait is megtalálod a hivatalos GitHub profilomon.
+## 🎒 Évfolyamok { #evfolyamok }
 
-💻 **[Látogasd meg a GitHub Profilomat!](https://github.com/czegledi-david)**
+Az órai anyagok évfolyamonként, a tanmenet sorrendjében. Minden órához magyarázat, példák és gyakorló feladatok tartoznak; a megoldások lecsukva várnak, amíg magad is meg nem próbáltad.
 
----
+<div class="grid cards" markdown>
 
+-   **9. évfolyam – Programozási alapok**
+
+    ---
+
+    Algoritmusok és folyamatábrák, számrendszerek, az első weboldalak és az első JavaScript-programok.
+
+    [Elmélet](9.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20elm%C3%A9let/01.md) · 18 óra<br>
+    [Gyakorlat](9.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/01.md) · 54 óra
+
+-   **10. évfolyam – Programozási alapok**
+
+    ---
+
+    Az első általános célú programozási nyelv: Python a változóktól az elágazásokon és ciklusokon át a listákig.
+
+    [Elmélet](10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20elm%C3%A9let/01.md) · 18 óra<br>
+    Gyakorlat · *hamarosan*
+
+-   **12. évfolyam – Asztali alkalmazások fejlesztése**
+
+    ---
+
+    Objektumorientált C#, fájlkezelés, hibakeresés és grafikus felület WPF-fel – rengeteg futtatható példával.
+
+    [Elmélet](12.%20%C3%A9vfolyam/Asztali%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20elm%C3%A9let/01.md) · 36 óra<br>
+    [Gyakorlat](12.%20%C3%A9vfolyam/Asztali%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20gyakorlat/001.md) · 108 óra
+
+-   **13. évfolyam – Asztali és mobil alkalmazások fejlesztése és tesztelése**
+
+    ---
+
+    Haladó OOP, algoritmusok, tiszta kód, unit tesztelés, Android-alkalmazások React Native-val – és a vizsgaremek.
+
+    [Elmélet](13.%20%C3%A9vfolyam/Asztali%20%C3%A9s%20mobil%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20%C3%A9s%20tesztel%C3%A9se%20elm%C3%A9let/01.md) · 62 óra<br>
+    [Gyakorlat](13.%20%C3%A9vfolyam/Asztali%20%C3%A9s%20mobil%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20%C3%A9s%20tesztel%C3%A9se%20gyakorlat/001.md) · 154 óra
+
+</div>
+
+## 📚 Témakörök
+
+Évfolyamtól független, átfogó tananyagok egy-egy nyelvhez vagy területhez – ismétléshez és utánanézéshez is jól jönnek.
+
+<div class="grid cards" markdown>
+
+-   🚀 **[C# programozás](C%23/00_ora.md)**
+
+    A nyelv alapjai, vezérlési szerkezetek, tömbök, programozási tételek, Windows Forms és WPF.
+
+-   🐍 **[Python](Python/0.00.md)**
+
+    Szintaktika, adatkezelés, fájlok és tiszta kód, rövid gyakorló feladatokkal.
+
+-   🧱 **[OOP elmélet](OOP%20elm%C3%A9let/a.md)**
+
+    Osztályok, objektumok, öröklődés és tervezés – az objektumorientált szemlélet lépésről lépésre.
+
+-   🌐 **[HTML](HTML/0.00.md)**
+
+    Szemantikus weboldalszerkezet, táblázatok, űrlapok, validálás és egy vizsgaszerű projektfeladat.
+
+-   🐙 **[GitHub alapok](Github%20Alapok/1.md)**
+
+    Verziókezelés öt leckében: feltöltés, letöltés, ágak, fork és pull request.
+
+-   🔗 **[Fontos linkek](Fontos%20Linkek/linkek.md)**
+
+    Az órákon használt programok hivatalos letöltései, telepítési tippek és dokumentációk.
+
+</div>
+
+## 🏁 Vizsgafelkészítés
+
+<div class="grid cards" markdown>
+
+-   **[Szakmai vizsga felkészítő](Szakmai%20Vizsga/1.00_ora.md)**
+
+    ---
+
+    Kidolgozott vizsgafeladatok konzolos, Windows Forms és WPF megoldással. Az első feladatsor: [Pékség – sütés és eladás](Szakmai%20Vizsga/P%C3%A9ks%C3%A9g/1_feladat.md).
+
+-   **Ágazati alapvizsga felkészítő** 🔒
+
+    ---
+
+    A feladatsorok a vizsgaidőszakot megelőző felkészülési hetekben kerülnek fel.
+
+</div>
+
+## 🆕 Legutóbbi újdonságok
+
+- **2026.12.15.** – Megnyílt a [Szakmai vizsga felkészítő](Szakmai%20Vizsga/1.00_ora.md) az első kidolgozott feladatsorral.
+- **2026.12.15.** – Elkészült a [13. évfolyam gyakorlat](13.%20%C3%A9vfolyam/Asztali%20%C3%A9s%20mobil%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20%C3%A9s%20tesztel%C3%A9se%20gyakorlat/001.md) mind a 154 órája, a vizsgaremek leírásával együtt.
+- **2026.12.15.** – Elkészült a [13. évfolyam elmélet](13.%20%C3%A9vfolyam/Asztali%20%C3%A9s%20mobil%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20%C3%A9s%20tesztel%C3%A9se%20elm%C3%A9let/01.md) mind a 62 órája.
+- **2026.12.14.** – Megújult a [GitHub alapok](Github%20Alapok/1.md) fejezet és a [Fontos linkek](Fontos%20Linkek/linkek.md) oldal.
+
+Az összes változás a [Mérföldkövek](checkpoints.md) oldalon, a hírek a [Hírek és közlemények](blog/index.md) között olvashatók.
+
+## 💡 Hogyan használd az oldalt?
+
+<div class="grid" markdown>
+
+!!! tip "Előbb próbáld meg magad"
+    A megoldások **lecsukva** vannak. Először gondold végig, írd meg és futtasd le a saját gépeden – csak utána nyisd ki és vesd össze.
+
+!!! info "Keresés"
+    A ++ctrl+k++ billentyűkkel bármikor kereshetsz; a találat azt is mutatja, melyik alfejezetben szerepel a keresett szó.
+
+!!! example "Kódok és adatfájlok"
+    A kódblokkok jobb felső sarkában lévő ikonnal egy kattintással másolhatsz. A feladatok adatfájljai a feladat mellől letölthetők.
+
+!!! note "Sötét mód"
+    Esti tanuláshoz a fejlécben lévő napocska ikonnal válthatsz világos és sötét megjelenés között.
+
+</div>
+
+## 🌐 Kapcsolat és projektek
+
+A tananyagok mellett az iskolai és saját projektjeim forráskódja is megtalálható a GitHub-profilomon.
+
+[GitHub-profil megnyitása](https://github.com/czegledi-david){ .md-button }
 
 <br>
 

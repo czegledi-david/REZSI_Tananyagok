@@ -25,3 +25,50 @@
 .md-typeset table:not([class]) th {
     min-width: 0;
 }
+
+/* ---------- Főoldal ---------- */
+.md-typeset .fooldal-hero {
+    padding: 2rem 2rem 1.6rem;
+    margin-bottom: 1.2rem;
+    border-radius: 0.8rem;
+    background: linear-gradient(135deg, var(--md-primary-fg-color) 0%, var(--md-accent-fg-color) 100%);
+    color: var(--md-primary-bg-color);
+}
+.md-typeset .fooldal-hero h1 {
+    margin: 0 0 0.6rem;
+    color: inherit;
+    font-weight: 700;
+}
+.md-typeset .fooldal-hero p {
+    font-size: 0.95rem;
+    max-width: 42rem;
+}
+.md-typeset .fooldal-hero .md-button {
+    margin: 0.4rem 0.4rem 0 0;
+    color: var(--md-primary-bg-color);
+    border-color: var(--md-primary-bg-color);
+}
+.md-typeset .fooldal-hero .md-button--primary {
+    background-color: var(--md-primary-bg-color);
+    color: var(--md-primary-fg-color);
+}
+.md-typeset .fooldal-szamok {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: 0.8rem;
+    margin: 0 0 1.5rem;
+}
+.md-typeset .fooldal-szamok > div {
+    text-align: center;
+    padding: 0.8rem 0.4rem;
+    border-radius: 0.6rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    color: var(--md-default-fg-color--light);
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+.md-typeset .fooldal-szamok > div p { margin: 0; }
+.md-typeset .fooldal-szamok strong {
+    font-size: 1.6rem;
+    color: var(--md-primary-fg-color);
+}

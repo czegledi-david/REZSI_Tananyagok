@@ -23,8 +23,10 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/czegledi-david
       name: GitHub repo
+# Az extra.css minden módosításakor a ?v= utáni számot is át kell írni (pl. az aktuális dátumra),
+# különben a böngészők a régi, gyorsítótárazott változatot mutatják (a .htaccess 1 hónapig tárolja).
 extra_css:
-  - stylesheets/extra.css
+  - stylesheets/extra.css?v=20261215
 plugins:
   - awesome-nav
   - search

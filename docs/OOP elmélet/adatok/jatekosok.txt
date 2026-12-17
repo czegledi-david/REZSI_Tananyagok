@@ -1,0 +1,9 @@
+nev;csapat;golok;merkozesek
+Kovács Ádám;Füzesabony;12;14
+Nagy Botond;Eger;7;15
+Szabó Csongor;Füzesabony;15;15
+Tóth Dávid;Mezőkövesd;3;9
+Varga Endre;Eger;11;13
+Horváth Ferenc;Mezőkövesd;9;14
+Molnár Gergő;Füzesabony;0;5
+Farkas Henrik;Eger;6;12

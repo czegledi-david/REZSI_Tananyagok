@@ -3,9 +3,9 @@
 Ezen az oldalon követheted, hogy az egyes évfolyamok és témakörök digitális tananyagai milyen készültségi szinten állnak. A már elérhető tananyagok nevére kattintva rögtön az első órához vagy leckéhez jutsz.
 
 !!! abstract "Összesítés"
-    **🎒 Évfolyamok:** 10 tantárgyból (5 évfolyam × elmélet és gyakorlat) **7 elkészült**.
+    **🎒 Évfolyamok:** 10 tantárgyból (5 évfolyam × elmélet és gyakorlat) **8 elkészült**.
 
-    <progress value="70" max="100" style="width: 100%; height: 10px;"></progress>
+    <progress value="80" max="100" style="width: 100%; height: 10px;"></progress>
 
     **📚 Témakörök:** 12 modulból **5 elkészült**, 2 folyamatban, 5 tervezett (kb. 54%).
 
@@ -18,7 +18,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 | Évfolyam | Elmélet | Gyakorlat |
 | :---: | :--- | :--- |
 | **9.** | ✅ [**Programozási alapok elmélet**](9.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20elm%C3%A9let/01.md)<br><small>18/18 óra · elkészült: 2026.12.09.</small> | ✅ [**Programozási alapok gyakorlat**](9.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/01.md)<br><small>54/54 óra · elkészült: 2026.12.09.</small> |
-| **10.** | ✅ [**Programozási alapok elmélet**](10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20elm%C3%A9let/01.md)<br><small>18/18 óra · elkészült: 2026.12.14.</small> | ⏸️ Tervezett |
+| **10.** | ✅ [**Programozási alapok elmélet**](10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20elm%C3%A9let/01.md)<br><small>18/18 óra · elkészült: 2026.12.14.</small> | ✅ [**Programozási alapok gyakorlat**](10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/01.md)<br><small>54/54 óra · elkészült: 2026.12.17.</small> |
 | **11.** | ⏸️ Tervezett | ⏸️ Tervezett |
 | **12.** | ✅ [**Asztali alkalmazások fejlesztése elmélet**](12.%20%C3%A9vfolyam/Asztali%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20elm%C3%A9let/01.md)<br><small>36/36 óra · elkészült: 2026.12.10.</small> | ✅ [**Asztali alkalmazások fejlesztése gyakorlat**](12.%20%C3%A9vfolyam/Asztali%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20gyakorlat/001.md)<br><small>108/108 óra · elkészült: 2026.12.14.</small> |
 | **13.** | ✅ [**Asztali és mobil alkalmazások fejlesztése és tesztelése elmélet**](13.%20%C3%A9vfolyam/Asztali%20%C3%A9s%20mobil%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20%C3%A9s%20tesztel%C3%A9se%20elm%C3%A9let/01.md)<br><small>62/62 óra · elkészült: 2026.12.15.</small> | ✅ [**Asztali és mobil alkalmazások fejlesztése és tesztelése gyakorlat**](13.%20%C3%A9vfolyam/Asztali%20%C3%A9s%20mobil%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20%C3%A9s%20tesztel%C3%A9se%20gyakorlat/001.md)<br><small>154/154 óra · elkészült: 2026.12.15.</small> |
@@ -64,6 +64,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 
 ## Legutóbbi változások
 
+- **2026.12.17.** – Elkészült a **10. évfolyam Programozási alapok gyakorlat** tananyaga: mind az 54 óra Pythonban – kiírás, bemenet, típusok, műveletek, véletlen számok, elágazások és ciklusok, listák és programozási tételek, függvények, szövegkezelés, tuple és szótár, fájlkezelés letölthető adatfájlokkal, kivételkezelés, modulok és csomagok, végül az OOP alapjai és egy összefoglaló projektfeladat önértékeléssel. A számonkérésekhez mintafeladatsorok tartoznak; minden feladathoz lecsukható megoldás, a kódok lefuttatva.
 - **2026.12.15.** – Megnyílt a **Szakmai vizsga felkészítő** rész az első kidolgozott feladatsorral: **Pékség – sütés és eladás** (C# asztali alkalmazásfejlesztés). Feladatonként kidolgozott konzolos megoldás, Windows Forms megoldás a feladatlap szerinti vezérlőkkel, valamint WPF-változat a két technológia összevetésével; letölthető adatfájl és feladatlap.
 - **2026.12.15.** – Elkészült a **13. évfolyam Asztali és mobil alkalmazások fejlesztése és tesztelése gyakorlat** tananyaga: mind a 154 óra – OOP-feladatok, adatszerkezetek és algoritmusok futásidő-méréssel, tiszta kód, Aknakereső és Tetris lépésenként, csapatmunka GitHubon, tesztelés MSTesttel (unit-, modul-, integrációs, rendszer- és átvételi tesztek, Moq), Android-alkalmazások React Native-val és Expóval (környezet, APK, felület, navigáció, HTTP és saját ASP.NET Core REST API, JSON, gyorsítótár, Jest-tesztek), végül a vizsgaremek leírása ütemtervvel, beadandó-ellenőrzőlistával és angol bemutatóra felkészítéssel. Minden feladathoz lecsukható megoldás tartozik, a kódok és tesztek lefuttatva.
 - **2026.12.15.** – Elkészült a **13. évfolyam Asztali és mobil alkalmazások fejlesztése és tesztelése elmélet** tananyaga: mind a 62 óra – haladó OOP, algoritmusok, tiszta kód, unit tesztelés MSTesttel, mobilfejlesztés React Native-val és Expóval (TypeScript, Expo Router, Jest), végül egy 12 órás projektmunka a követelményektől a kiadásig. Ahol hasznos, Java- vagy TypeScript-összevetéssel, minden óra végén ellenőrző kérdésekkel és kódolvasási feladattal. Új menüpont: **13. évfolyam**.

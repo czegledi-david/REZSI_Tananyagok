@@ -15,8 +15,8 @@ hide:
 
 <div class="fooldal-szamok" markdown>
 
-<div markdown>**7**<br>évfolyamtantárgy</div>
-<div markdown>**450**<br>kidolgozott óra</div>
+<div markdown>**8**<br>évfolyamtantárgy</div>
+<div markdown>**504**<br>kidolgozott óra</div>
 <div markdown>**6**<br>témakör és segédlet</div>
 <div markdown>**1**<br>vizsgafeladatsor</div>
 
@@ -41,10 +41,10 @@ Az órai anyagok évfolyamonként, a tanmenet sorrendjében. Minden órához mag
 
     ---
 
-    Az első általános célú programozási nyelv: Python a változóktól az elágazásokon és ciklusokon át a listákig.
+    Az első általános célú programozási nyelv: Python a változóktól a listákon, függvényeken és fájlkezelésen át az OOP alapjaiig.
 
     [Elmélet](10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20elm%C3%A9let/01.md) · 18 óra<br>
-    Gyakorlat · *hamarosan*
+    [Gyakorlat](10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/01.md) · 54 óra
 
 -   **12. évfolyam – Asztali alkalmazások fejlesztése**
 
@@ -118,10 +118,10 @@ Az órai anyagok évfolyamonként, a tanmenet sorrendjében. Minden órához mag
 
 ## 🆕 Legutóbbi újdonságok
 
+- **2026.12.17.** – Elkészült a [10. évfolyam gyakorlat](10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/01.md) mind az 54 órája, letölthető adatfájlokkal és mintafeladatsorokkal.
 - **2026.12.15.** – Megnyílt a [Szakmai vizsga felkészítő](Szakmai%20Vizsga/1.00_ora.md) az első kidolgozott feladatsorral.
 - **2026.12.15.** – Elkészült a [13. évfolyam gyakorlat](13.%20%C3%A9vfolyam/Asztali%20%C3%A9s%20mobil%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20%C3%A9s%20tesztel%C3%A9se%20gyakorlat/001.md) mind a 154 órája, a vizsgaremek leírásával együtt.
 - **2026.12.15.** – Elkészült a [13. évfolyam elmélet](13.%20%C3%A9vfolyam/Asztali%20%C3%A9s%20mobil%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20%C3%A9s%20tesztel%C3%A9se%20elm%C3%A9let/01.md) mind a 62 órája.
-- **2026.12.14.** – Megújult a [GitHub alapok](Github%20Alapok/1.md) fejezet és a [Fontos linkek](Fontos%20Linkek/linkek.md) oldal.
 
 Az összes változás a [Mérföldkövek](checkpoints.md) oldalon, a hírek a [Hírek és közlemények](blog/index.md) között olvashatók.
 

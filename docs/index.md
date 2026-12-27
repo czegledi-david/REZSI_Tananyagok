@@ -85,9 +85,9 @@ Az órai anyagok évfolyamonként, a tanmenet sorrendjében. Minden órához mag
 
     A nyelv alapjai, vezérlési szerkezetek, tömbök, programozási tételek, Windows Forms és WPF.
 
--   🐍 **[Python](Python/0.00.md)**
+-   🐍 **[Python](Python/01.md)**
 
-    Szintaktika, adatkezelés, fájlok és tiszta kód, rövid gyakorló feladatokkal.
+    20 lecke a kiírástól a fájlkezelésen át az OOP-ig – lefuttatott példákkal, megoldott feladatokkal és ágazati vizsgafelkészítővel.
 
 -   🧱 **[OOP elmélet](OOP%20elm%C3%A9let/01.md)**
 
@@ -127,10 +127,10 @@ Az órai anyagok évfolyamonként, a tanmenet sorrendjében. Minden órához mag
 
 ## 🆕 Legutóbbi újdonságok
 
+- **2026.12.27.** – Átdolgozva a [Python](Python/01.md) témakör: 20 egységes lecke, ágazati vizsgafelkészítővel és összefoglaló feladatsorral.
 - **2026.12.17.** – Átdolgozva és kibővítve az [OOP elmélet](OOP%20elm%C3%A9let/01.md): 17 egységes lecke, lefuttatott példákkal és gyakorló feladatokkal.
 - **2026.12.17.** – Megnyílt az [Ágazati alapvizsga felkészítő](%C3%81gazati%20Alapvizsga%20Felk%C3%A9sz%C3%ADt%C5%91/1.00_ora.md) az első kidolgozott feladatsorral.
 - **2026.12.17.** – Elkészült a [11. évfolyam elmélet](11.%20%C3%A9vfolyam/Asztali%20alkalmaz%C3%A1sok%20fejleszt%C3%A9se%20elm%C3%A9let/01.md) mind a 36 órája, a vizsgafelkészítő részek pedig mostantól állandóan elérhetők.
-- **2026.12.17.** – Elkészült a [10. évfolyam gyakorlat](10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/01.md) mind az 54 órája, letölthető adatfájlokkal és mintafeladatsorokkal.
 
 Az összes változás a [Mérföldkövek](checkpoints.md) oldalon, a hírek a [Hírek és közlemények](blog/index.md) között olvashatók.
 

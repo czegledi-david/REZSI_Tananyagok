@@ -7,7 +7,7 @@ Ezen az oldalon követheted, hogy az egyes évfolyamok és témakörök digitál
 
     <progress value="90" max="100" style="width: 100%; height: 10px;"></progress>
 
-    **📚 Témakörök:** 12 modulból **6 elkészült**, 1 folyamatban, 5 tervezett (kb. 58%).
+    **📚 Témakörök:** 12 modulból **7 elkészült**, 5 tervezett (kb. 58%).
 
     <progress value="58" max="100" style="width: 100%; height: 10px;"></progress>
 
@@ -37,12 +37,12 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 | 🎓 | [**Ágazati alapvizsga felkészítő**](%C3%81gazati%20Alapvizsga%20Felk%C3%A9sz%C3%ADt%C5%91/1.00_ora.md) | 2026.08.08 | folyamatosan bővül | Magabiztos vizsgaeredmény: kidolgozott feladatsorok weboldal-kódolással, Python-programozással és Packet Tracer-hálózattal |
 | 🏁 | [**Szakmai vizsga felkészítő**](Szakmai%20Vizsga/1.00_ora.md) | 2026.08.16 | folyamatosan bővül | Magabiztos, sikeres szakmai vizsga: kidolgozott vizsgafeladatok konzolos, Windows Forms és WPF megoldással |
 | 🧱 | [**OOP elmélet**](OOP%20elm%C3%A9let/01.md) | 2026.09.10 | 2026.12.17 | Objektumorientált szemlélet C#-ban: osztályok, adatrejtés, öröklődés, polimorfizmus, interfészek, UML és tervezési elvek (17 lecke) |
+| 🐍 | [**Python programozás**](Python/01.md) | 2026.07.23 | 2026.12.27 | A 10. évfolyam programozási anyaga és az ágazati vizsga Python-része: alapoktól a fájlkezelésen és kivételkezelésen át az OOP-ig, vizsgafelkészítővel (20 lecke) |
 
 ### ⏳ Folyamatban
 
 | | Tantárgy / Modul | Kezdés | Állapot | Fókusz / Célkitűzés |
 | :---: | :--- | :---: | :---: | :--- |
-| 🐍 | [**Python programozás**](Python/0.00.md) | 2026.07.23 | **99%**<br><progress value="99" max="100" style="width: 80px; height: 8px;"></progress> | Szintaktika, adatkezelés, tiszta kód |
 
 ### ⏸️ Tervezett
 
@@ -64,6 +64,7 @@ Az órai anyagok évfolyamonként, a tanmenetek sorrendjében. Minden évfolyamn
 
 ## Legutóbbi változások
 
+- **2026.12.27.** – Elkészült a **Python** témakör átdolgozott, egységes változata: 20 lecke saját szöveggel – környezet, kiírás és beolvasás, típusok és konverzió, műveletek és a `math` modul, elágazások, `while` és `for` ciklus, véletlenszámok, listák, szövegkezelés, programozási tételek (rendezéssel és bináris kereséssel), függvények, tuple, halmaz és szótár, fájlkezelés (fájlból listák listájába), kivételkezelés, modulok és csomagok, OOP, végül egy ágazati vizsgafelkészítő lecke mintafeladatsorral és egy összefoglaló feladatsor. Minden lecke végén ellenőrző kérdések, kódolvasási és gyakorló feladat lecsukható megoldással; a kódok lefuttatva, letölthető adatfájlokkal. A leckék új címen (`01`–`20`) érhetők el, a 10. évfolyam óráiról a megfelelő leckékre mutatnak a hivatkozások.
 - **2026.12.17.** – Elkészült az **OOP elmélet** témakör átdolgozott, egységes változata: 17 lecke C#-ban – a procedurális és az objektumorientált szemlélettől az osztályokon, tulajdonságokon, konstruktorokon, statikus tagokon, érték- és referenciatípusokon át az öröklődésig, a polimorfizmusig, az absztrakt osztályokig és az interfészekig, majd az osztályok kapcsolatai UML-lel, az enum és a névterek, a kivételek és a fájlból objektumlistába olvasás, végül a SOLID tervezési elvek és egy összefoglaló feladat. Minden lecke végén ellenőrző kérdések, kódolvasási és gyakorló feladat lecsukható megoldással; a kódok lefuttatva, osztálydiagramokkal. A leckék új címen (`01`–`17`) érhetők el.
 - **2026.12.17.** – Megnyílt az **Ágazati alapvizsga felkészítő** az első kidolgozott feladatsorral: **2025 – Piramisok, Python, Rezsinet**. Részenként kidolgozott megoldás: a Piramisok weboldal HTML- és CSS-kódja lépésenként, a három Python-program (páros-páratlan, áthaladások fájlból, hatoslottó) magyarázattal, valamint a Rezsinet hálózat Packet Tracer-beállítása parancsonként, ellenőrzési lépésekkel. Letölthető forrásfájlok és feladatlap, minden részhez beadás előtti ellenőrzőlista.
 - **2026.12.17.** – Elkészült a **11. évfolyam Asztali alkalmazások fejlesztése elmélet** tananyaga: mind a 36 óra C#-ban – programozási alapfogalmak, változók és típusok, kifejezések és precedencia, szövegkezelés, típuskonverzió és beolvasás, metódusok és paraméterátadás, véletlen számok és a `Math` osztály, elágazások és ciklusok, tömbök, kétdimenziós tömbök és listák, hibatípusok, hibakeresés és kivételkezelés, végül a programozási tételek pszeudokóddal, folyamatábrával és C#-kóddal. A számonkérésekhez mintafeladatlapok tartoznak; minden óra végén ellenőrző kérdések és kódolvasási feladatok lecsukható megoldással, a kódok lefuttatva. Új menüpont: **11. évfolyam**.

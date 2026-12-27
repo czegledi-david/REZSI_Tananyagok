@@ -4,6 +4,7 @@ Három, egymástól független program – mindegyiket **külön fájlba** kell 
 
 !!! info "Előkészítés"
     - Az `athaladasok.txt` a [forrásfájlok](adatok/agazati_2025_forrasok.zip) között van (külön is letölthető: [athaladasok.txt](adatok/athaladasok.txt)). A programmal **egy mappába** tedd.
+    - Felkészülés a Python-részre: [Python – 19. Felkészülés az ágazati alapvizsgára](../../Python/19.md) (feladattípusok, gyakori hibák, mintafeladatsor)
     - Kapcsolódó tananyag: [10. évfolyam gyakorlat – Véletlenszám generálása](../../10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/09.md), [Lista létrehozása, feltöltése](../../10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/17.md), [Fájlkezelés: fájlba írás](../../10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/41.md), [beolvasás és feldolgozás](../../10.%20%C3%A9vfolyam/Programoz%C3%A1si%20alapok%20gyakorlat/42.md)
 
 ## 1. Páros vagy páratlan? (8 pont)

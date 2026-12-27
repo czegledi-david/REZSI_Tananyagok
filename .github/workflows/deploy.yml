@@ -52,3 +52,4 @@ jobs:
           local-dir: ./site/
           # Az FTP-fiók gyökere már az aldomain mappája
           server-dir: ./
+          state-name: .ftp-deploy-sync-state-2.json

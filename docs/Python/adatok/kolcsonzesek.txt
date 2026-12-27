@@ -1,0 +1,9 @@
+Kiss Anna;Egri csillagok;12
+Nagy Bence;A Pál utcai fiúk;21
+Szabó Csilla;Abigél;7
+Tóth Dénes;Egri csillagok;16
+Varga Emese;Légy jó mindhalálig;14
+Horváth Ferenc;Abigél;30
+Molnár Gréta;A kőszívű ember fiai;9
+Farkas Henrik;Egri csillagok;5
+Kiss Anna;Abigél;18

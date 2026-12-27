@@ -1,0 +1,9 @@
+nev;osztaly;pont
+Kovács Anna;10.A;87
+Nagy Bence;10.B;54
+Szabó Csilla;10.A;92
+Tóth Dénes;10.B;38
+Varga Emese;10.A;71
+Horváth Ferenc;10.B;66
+Molnár Gréta;10.A;45
+Farkas Henrik;10.B;79
